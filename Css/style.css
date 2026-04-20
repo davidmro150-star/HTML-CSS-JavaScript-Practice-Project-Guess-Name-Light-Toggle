@@ -1,0 +1,60 @@
+#guessName{
+  background-color: rgb(255, 255, 255);
+  border: 1;
+  outline: none;
+  border-radius: 10px;
+  color: black;
+  padding: 15px 40px;
+  background: none;
+  box-shadow: 5px 4px 5px 5px rgba(0, 0, 0, 0.8);
+}
+
+.bob{
+  text-align: center;
+  padding-top: 50px;
+}
+.bob p{
+  font-size: 25px;
+  font-weight: 700;
+}
+.bob button{
+  margin-left: 20px;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: aqua;
+  background-color: orangered;
+  box-shadow: 5px 4px 5px 5px rgba(0, 0, 0, 0.8);
+}
+
+
+
+.kala{
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px;
+
+}
+.bulb{
+  width: 150px;
+  height: 150px;
+  align-items: center;
+}
+  
+
+.mama{
+ 
+  margin-left: 10px;
+}
+.kala button{
+  border-radius: 10px;
+  padding: 15px 30px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  gap: 10px;
+  background-color: blueviolet;
+}
